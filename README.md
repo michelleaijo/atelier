@@ -1,1 +1,4 @@
-this is my portfolio, its in progress
+atelier
+
+
+walk into my shop of trinkets. find something you like?
